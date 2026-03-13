@@ -1,0 +1,42 @@
+David Kim
+david.kim@email.com | (555) 567-8901
+
+PROFESSIONAL SUMMARY
+Cloud Solutions Architect with 9+ years of experience designing and deploying enterprise-scale cloud solutions. Expert in AWS services, multi-cloud strategies, and cost optimization. Strong background in security and compliance.
+
+EXPERIENCE
+Cloud Solutions Architect, EnterpriseTech (2019-Present)
+- Architected AWS solutions for 50+ enterprise clients across various industries
+- Designed multi-region disaster recovery solutions achieving 99.99% uptime
+- Led cloud migration projects moving 1000+ on-premises workloads to AWS
+- Reduced cloud costs for clients by $2M+ annually through optimization strategies
+
+Senior Cloud Architect, CloudConsult (2017-2019)
+- Designed high-availability architectures on AWS, Azure, and GCP
+- Implemented security frameworks complying with HIPAA, SOC2, and PCI-DSS
+- Mentored junior architects on cloud best practices and patterns
+- Created reference architectures for microservices deployments
+
+AWS Solutions Architect, CloudFirst Inc (2015-2017)
+- Consulted with clients on cloud migration strategies
+- Designed cost-optimized architectures saving 40% on infrastructure spend
+- Implemented monitoring and logging solutions using CloudWatch and ELK
+- Trained enterprise teams on AWS services and best practices
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS (deep expertise across 80+ services), Azure, GCP
+Architecture: Microservices, Serverless, High Availability, Disaster Recovery
+Infrastructure: EC2, ECS, Lambda, RDS, S3, CloudFront, VPC
+DevOps: Terraform, CloudFormation, Ansible, CI/CD pipelines
+Security: IAM, KMS, VPC Security, WAF, Secrets Manager
+Databases: RDS, DynamoDB, Redshift, ElastiCache
+Languages: Python, Bash, Java
+
+EDUCATION
+Master of Science in Cloud Computing, Carnegie Mellon University (2015)
+Bachelor of Science in Computer Science, Cornell University (2013)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Professional
+AWS Certified Security - Specialty
+AWS Certified DevOps Engineer - Professional

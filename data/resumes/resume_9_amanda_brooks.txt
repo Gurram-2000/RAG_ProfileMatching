@@ -1,0 +1,40 @@
+Amanda Brooks
+amanda.brooks@email.com | (555) 012-3456
+
+PROFESSIONAL SUMMARY
+Security Engineer with 7+ years of experience in cybersecurity, penetration testing, and vulnerability management. Expert in securing cloud environments and implementing security best practices.
+
+EXPERIENCE
+Senior Security Engineer, CyberDefense Inc (2019-Present)
+- Led security architecture design for enterprise cloud environments
+- Implemented Zero Trust security model reducing breach risk by 95%
+- Conducted security audits and penetration testing for 50+ clients
+- Developed security policies and compliance frameworks
+
+Security Engineer, InfoSecPro (2017-2019)
+- Managed vulnerability assessment and remediation programs
+- Performed penetration testing and red team exercises
+- Implemented SIEM solutions using Splunk and ELK
+- Provided security training to development teams
+
+Junior Security Analyst, SecureIT (2015-2017)
+- Monitored security logs and alerts
+- Analyzed security incidents and created incident response reports
+- Performed vulnerability scanning using Nessus and OpenVAS
+
+TECHNICAL SKILLS
+Security Tools: Burp Suite, Metasploit, Wireshark, Nessus
+Cloud Security: AWS Security, Azure Security, GCP Security
+SIEM: Splunk, ELK Stack, Datadog
+Languages: Python, Bash, PowerShell
+Databases: SQL
+Compliance: HIPAA, PCI-DSS, SOC2, GDPR
+Certifications Background: CEH, OSCP
+
+EDUCATION
+Bachelor of Science in Cybersecurity, Carnegie Mellon University (2015)
+
+CERTIFICATIONS
+Certified Ethical Hacker (CEH)
+Offensive Security Certified Professional (OSCP)
+AWS Certified Security - Specialty

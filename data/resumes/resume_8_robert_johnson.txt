@@ -1,0 +1,38 @@
+Robert Johnson
+robert.johnson@email.com | (555) 901-2345
+
+PROFESSIONAL SUMMARY
+Solutions Architect with 10+ years of experience designing enterprise solutions across various industries. Expertise in system design, technology evaluation, and enterprise transformation.
+
+EXPERIENCE
+Principal Solutions Architect, EnterpriseSystems (2019-Present)
+- Architected end-to-end solutions for Fortune 500 companies
+- Led digital transformation initiatives resulting in 40% efficiency gains
+- Managed technical teams and vendor relationships
+- Conducted workshops with C-level executives on technology strategies
+
+Solutions Architect, ConsultingPlus (2016-2019)
+- Designed solutions for ERP, CRM, and HCM implementations
+- Led proof-of-concepts and technology evaluations
+- Managed multi-million dollar implementation projects
+- Provided technical guidance to development teams
+
+Senior Systems Analyst, TechSolutions (2013-2016)
+- Analyzed business requirements and designed system solutions
+- Documented technical specifications and architecture diagrams
+- Supported implementation and deployment of enterprise systems
+
+TECHNICAL SKILLS
+Enterprise Systems: SAP, Oracle, Salesforce, Workday, Dynamics 365
+Cloud: AWS, Azure, Google Cloud
+Databases: Oracle, SQL Server, PostgreSQL
+Architecture Patterns: Microservices, Serverless, Event-Driven
+Tools: Visio, Lucidchart, JIRA, Confluence
+Methodologies: TOGAF, Agile, Waterfall
+
+EDUCATION
+Master of Business Administration, University of Chicago (2014)
+Bachelor of Science in Information Technology, Indiana University (2012)
+
+CERTIFICATIONS
+TOGAF Certified, AWS Certified Solutions Architect Professional

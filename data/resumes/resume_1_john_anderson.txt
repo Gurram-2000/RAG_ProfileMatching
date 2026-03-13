@@ -1,0 +1,36 @@
+John Anderson
+john.anderson@email.com | (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Experienced Machine Learning Engineer with 6+ years of expertise in building scalable ML systems using Python, TensorFlow, and AWS. Proven track record of delivering production-grade solutions for data-intensive applications.
+
+EXPERIENCE
+Senior ML Engineer, DataTech Solutions (2020-Present)
+- Designed and deployed ML pipelines processing 100M+ records daily using PySpark and AWS
+- Built recommendation system using TensorFlow achieving 45% improvement in user engagement
+- Mentored team of 5 junior engineers on ML best practices and code quality
+
+ML Engineer, CloudDataCorp (2018-2020)
+- Developed NLP models for sentiment analysis using PyTorch and BERT
+- Implemented feature engineering pipeline reducing model training time by 60%
+- Collaborated with data engineers to optimize SQL queries for feature extraction
+
+Data Scientist, Analytics Start-up (2017-2018)
+- Built predictive models using scikit-learn for customer churn prediction
+- Automated data pipeline using Airflow and Docker containers
+- Created dashboards using Tableau for stakeholder visualization
+
+TECHNICAL SKILLS
+Languages: Python, SQL, Java, Go
+ML/DL Frameworks: TensorFlow, PyTorch, scikit-learn, XGBoost
+Cloud & Infrastructure: AWS (EC2, S3, SageMaker), Docker, Kubernetes, Terraform
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Git, Jupyter, Airflow, Jenkins
+
+EDUCATION
+Master of Science in Machine Learning, Stanford University (2017)
+Bachelor of Science in Computer Science, UC Berkeley (2015)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Professional
+Google Cloud Professional Data Engineer Certificate

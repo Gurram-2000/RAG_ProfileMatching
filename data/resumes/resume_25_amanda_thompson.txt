@@ -1,0 +1,36 @@
+Amanda Thompson
+amanda.thompson@email.com | (555) 678-9012
+
+PROFESSIONAL SUMMARY
+Release Engineer with 5+ years of experience managing software releases and deployment infrastructure. Expert in release management, CI/CD, and infrastructure automation.
+
+EXPERIENCE
+Senior Release Engineer, ReleaseManagement (2020-Present)
+- Managed releases for 20+ products with 100+ deployments monthly
+- Implemented GitOps reducing deployment time by 80%
+- Automated infrastructure provisioning reducing manual work by 90%
+- Managed release calendar and coordinated cross-team deployments
+
+Release Engineer, DevOpsFirst (2018-2020)
+- Developed release automation scripts and tools
+- Implemented deployment pipelines for microservices
+- Managed environments and configuration management
+
+Junior Release Engineer, SoftwareCorp (2016-2018)
+- Assisted with release planning and execution
+- Maintained release documentation
+- Supported deployment activities
+
+TECHNICAL SKILLS
+CI/CD: Jenkins, GitLab CI, GitHub Actions, CircleCI
+Infrastructure: Terraform, CloudFormation, Ansible
+Containerization: Docker, Kubernetes, Helm
+Scripting: Bash, Python, Go
+Cloud: AWS, Azure, GCP
+Release Tools: Jira, Confluence, GitHub
+
+EDUCATION
+Bachelor of Science in Information Technology, University of Washington (2016)
+
+CERTIFICATIONS
+Linux Foundation Certified Kubernetes Administrator (CKA)

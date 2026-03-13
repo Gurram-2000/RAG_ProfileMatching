@@ -1,0 +1,34 @@
+Patricia Chen
+patricia.chen@email.com | (555) 456-7890
+
+PROFESSIONAL SUMMARY
+Database Administrator with 7+ years of experience managing large-scale enterprise databases. Expert in performance tuning, backup/recovery, and database security.
+
+EXPERIENCE
+Senior DBA, EnterpriseDB Inc (2019-Present)
+- Managed Oracle and PostgreSQL databases serving 1000+ concurrent users
+- Implemented automated backup and recovery procedures
+- Performed capacity planning reducing infrastructure costs by 30%
+
+Database Administrator, DataCorp (2017-2019)
+- Optimized SQL queries improving performance by 40%
+- Implemented high-availability solutions with 99.99% uptime
+- Managed database replication and failover procedures
+
+Junior DBA, TechServices (2015-2017)
+- Performed database monitoring and maintenance
+- Created backup and restore procedures
+- Supported application teams on database issues
+
+TECHNICAL SKILLS
+Databases: Oracle, PostgreSQL, MySQL, SQL Server
+Languages: SQL, PL/SQL, Python
+Tools: Toad, SQL*Plus, pgAdmin
+Cloud: AWS RDS, Azure Database
+Specialization: Performance Tuning, High Availability, Security
+
+EDUCATION
+Bachelor of Science in Information Technology, Florida State (2015)
+
+CERTIFICATIONS
+Oracle Certified Associate Database Administrator

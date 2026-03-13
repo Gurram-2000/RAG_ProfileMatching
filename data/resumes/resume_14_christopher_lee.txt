@@ -1,0 +1,35 @@
+Christopher Lee
+christopher.lee@email.com | (555) 567-8901
+
+PROFESSIONAL SUMMARY
+Technical Project Manager with 6+ years of experience leading software development teams. Strong background in Agile methodologies, stakeholder management, and technical delivery.
+
+EXPERIENCE
+Senior Technical Project Manager, AgileFirst (2020-Present)
+- Managed $5M portfolio of software projects
+- Led team of 20 engineers across multiple product lines
+- Implemented Agile/Scrum improving team velocity by 35%
+
+Project Manager, SoftwareSolutions (2017-2020)
+- Managed 10+ concurrent projects with $1M+ budgets
+- Tracked project metrics and reported to executive leadership
+- Facilitated cross-functional collaboration
+
+Associate Project Manager, StartupTech (2016-2017)
+- Supported project planning and tracking
+- Coordinated with development and QA teams
+- Managed project documentation
+
+TECHNICAL SKILLS
+Methodologies: Agile, Scrum, Kanban, Waterfall
+Tools: JIRA, Confluence, Azure DevOps, Monday.com
+Technical Knowledge: Software Development, CI/CD, Cloud
+Analytics: SQL, Tableau, Excel VBA
+
+EDUCATION
+Master of Business Administration, Georgia Tech (2016)
+Bachelor of Science in Computer Science, University of Florida (2015)
+
+CERTIFICATIONS
+Certified ScrumMaster (CSM)
+Project Management Professional (PMP)

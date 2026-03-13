@@ -1,0 +1,31 @@
+Laura Martinez
+laura.martinez@email.com | (555) 456-7890
+
+PROFESSIONAL SUMMARY
+Blockchain Developer with 4+ years of experience building distributed applications and smart contracts. Expertise in Ethereum, Solidity, and blockchain architecture.
+
+EXPERIENCE
+Senior Blockchain Developer, BlockchainCorp (2021-Present)
+- Developed smart contracts for DeFi applications managing $100M+ in assets
+- Implemented security audits and vulnerability testing
+- Optimized gas costs reducing transaction fees by 40%
+
+Blockchain Developer, CryptoTech (2019-2021)
+- Developed Ethereum smart contracts using Solidity
+- Built dApps using Web3.js and ethers.js
+- Participated in security audits and code reviews
+
+Junior Developer, BlockchainStartup (2017-2019)
+- Assisted with smart contract development
+- Implemented blockchain integration features
+- Performed testing and debugging
+
+TECHNICAL SKILLS
+Languages: Solidity, JavaScript, Python, Rust
+Blockchain: Ethereum, Polygon, Binance Smart Chain
+Tools: Hardhat, Truffle, MetaMask, Remix IDE
+Concepts: Smart Contracts, DeFi, NFTs, DAOs
+Security: Auditing, Penetration Testing, Best Practices
+
+EDUCATION
+Bachelor of Science in Computer Science, University of Illinois (2017)

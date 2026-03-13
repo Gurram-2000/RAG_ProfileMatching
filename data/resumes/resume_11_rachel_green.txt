@@ -1,0 +1,29 @@
+Rachel Green
+rachel.green@email.com | (555) 234-5678
+
+PROFESSIONAL SUMMARY
+Software Engineer with 4+ years of experience building reliable, scalable software systems. Specialization in backend services, databases, and API development using Python and Java.
+
+EXPERIENCE
+Software Engineer, TechCorp Solutions (2021-Present)
+- Developed microservices using Python and Java handling 100K requests daily
+- Designed and optimized MongoDB queries for customer analytics
+- Implemented caching layer reducing database load by 50%
+
+Engineer, StartupInc (2019-2021)
+- Built REST APIs using FastAPI and Django
+- Performed database optimization and query tuning
+- Contributed to continuous deployment infrastructure
+
+TECHNICAL SKILLS
+Languages: Python, Java, C++
+Frameworks: FastAPI, Django, Spring Boot
+Databases: MongoDB, PostgreSQL, Redis
+Cloud: AWS, Docker, Kubernetes
+Tools: Git, Jenkins, JIRA
+
+EDUCATION
+Bachelor of Science in Software Engineering, UC Davis (2019)
+
+CERTIFICATIONS
+AWS Certified Developer Associate

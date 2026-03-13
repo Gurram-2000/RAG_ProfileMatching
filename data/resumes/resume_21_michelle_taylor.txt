@@ -1,0 +1,26 @@
+Michelle Taylor
+michelle.taylor@email.com | (555) 234-6789
+
+PROFESSIONAL SUMMARY
+Accessibility Engineer with 4+ years of experience ensuring digital products are accessible to all users. Expert in WCAG compliance, accessibility testing, and universal design principles.
+
+EXPERIENCE
+Senior Accessibility Engineer, AccessFirst (2021-Present)
+- Conducted accessibility audits for 50+ web applications
+- Remediated accessibility issues improving WCAG 2.1 AA compliance
+- Implemented accessibility testing in CI/CD pipeline
+
+Accessibility Specialist, TechAccessibility (2019-2021)
+- Performed manual and automated accessibility testing
+- Created accessibility requirements and design guidance
+- Trained designers and developers on accessibility best practices
+
+TECHNICAL SKILLS
+Tools: NVDA, JAWS, axe DevTools, Lighthouse, WAVE
+Standards: WCAG 2.1, Section 508, ADA
+Testing: Manual testing, Automated testing, User testing
+Technologies: HTML, CSS, JavaScript accessibility
+Methodologies: Universal Design, Inclusive Design
+
+EDUCATION
+Bachelor of Science in Human-Computer Interaction, CMU (2019)

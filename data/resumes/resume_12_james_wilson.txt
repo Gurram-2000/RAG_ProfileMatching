@@ -1,0 +1,25 @@
+James Wilson
+james.wilson@email.com | (555) 345-6789
+
+PROFESSIONAL SUMMARY
+UI/UX Designer with 5+ years of experience creating beautiful, intuitive digital experiences. Expert in user research, prototyping, and design systems for web and mobile applications.
+
+EXPERIENCE
+Senior UX Designer, DesignStudio (2020-Present)
+- Led design system implementation for 50+ components
+- Conducted user research affecting product strategy
+- Designed interfaces for mobile app with 2M+ downloads
+
+UX Designer, CreativeAgency (2018-2020)
+- Created prototypes and wireframes using Figma
+- Performed usability testing and A/B testing
+- Collaborated with developers on implementation
+
+TECHNICAL SKILLS
+Design Tools: Figma, Adobe XD, Sketch, Illustrator
+Prototyping: InVision, Axure, Protopie
+Research: User Testing, Surveys, Analytics
+Web: HTML, CSS fundamentals, Responsive Design
+
+EDUCATION
+Bachelor of Arts in Graphic Design, RISD (2018)
