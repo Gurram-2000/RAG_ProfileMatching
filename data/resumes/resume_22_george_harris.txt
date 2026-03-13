@@ -1,0 +1,38 @@
+George Harris
+george.harris@email.com | (555) 345-6789
+
+PROFESSIONAL SUMMARY
+Technical Lead with 8+ years of experience leading software engineering teams and architecting large-scale systems. Strong background in mentoring, code quality, and technical strategy.
+
+EXPERIENCE
+Technical Lead, InnovateTech (2020-Present)
+- Led team of 10 engineers delivering 3 major product releases
+- Architected microservices platform supporting 10M+ users
+- Established coding standards and code review practices
+- Mentored 5 junior engineers to senior positions
+
+Senior Software Engineer, TechInnovation (2017-2020)
+- Designed and developed core platform services
+- Led technical design reviews and architecture discussions
+- Implemented CI/CD pipeline improving deployment frequency
+- Contributed to 5+ major product features
+
+Software Engineer, StartupTech (2015-2017)
+- Developed full-stack features using React and Python
+- Participated in code reviews and technical discussions
+- Contributed to system architecture design
+
+TECHNICAL SKILLS
+Languages: Python, Java, JavaScript, Go
+Architecture: Microservices, Event-Driven, CQRS
+Cloud: AWS, Kubernetes, Docker
+Databases: PostgreSQL, MongoDB, Redis
+Leadership: Team Management, Mentoring, Architecture Design
+Tools: Git, JIRA, Confluence
+
+EDUCATION
+Master of Science in Computer Science, Stanford University (2015)
+Bachelor of Science in Computer Science, MIT (2013)
+
+CERTIFICATIONS
+AWS Solutions Architect Professional

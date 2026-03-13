@@ -1,0 +1,32 @@
+Nancy Edwards
+nancy.edwards@email.com | (555) 012-3456
+
+PROFESSIONAL SUMMARY
+E-Commerce Developer with 5+ years of experience building online retail platforms. Expert in e-commerce technologies, payment processing, and inventory management.
+
+EXPERIENCE
+Senior E-Commerce Developer, OnlineRetail (2020-Present)
+- Developed e-commerce platform processing $50M annually
+- Implemented payment gateway integration with Stripe and PayPal
+- Optimized checkout flow reducing cart abandonment by 25%
+
+E-Commerce Developer, ShopTech (2018-2020)
+- Developed features for Shopify and WooCommerce platforms
+- Implemented inventory management and order tracking systems
+- Integrated third-party APIs for payment and shipping
+
+Junior Developer, EcommerceStartup (2016-2018)
+- Implemented product catalog and shopping cart features
+- Performed e-commerce platform maintenance
+- Supported QA testing of e-commerce features
+
+TECHNICAL SKILLS
+Platforms: Shopify, WooCommerce, Magento, BigCommerce
+Languages: JavaScript, Python, PHP, SQL
+Frontend: React, Vue.js, HTML5, CSS3
+Payments: Stripe, PayPal, Square, Authorize.net
+Databases: MySQL, PostgreSQL, MongoDB
+Cloud: AWS, Shopify Cloud
+
+EDUCATION
+Bachelor of Science in Computer Science, University of Virginia (2016)

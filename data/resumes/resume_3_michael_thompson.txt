@@ -1,0 +1,41 @@
+Michael Thompson
+michael.thompson@email.com | (555) 345-6789
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 8+ years of experience building and managing infrastructure at scale. Expert in containerization, orchestration, and cloud architecture. Passionate about automation and infrastructure-as-code.
+
+EXPERIENCE
+Principal DevOps Engineer, CloudScale Inc (2019-Present)
+- Architected multi-region Kubernetes clusters managing 1000+ microservices
+- Designed and implemented Infrastructure-as-Code using Terraform affecting 50+ services
+- Reduced infrastructure costs by 40% through optimization and reserved instances
+- Led migration of on-premises systems to AWS cloud
+
+Senior DevOps Engineer, DevOpsFirst (2017-2019)
+- Built monitoring and alerting systems using Prometheus and ELK stack
+- Automated deployment pipeline using GitLab CI/CD reducing release time from days to hours
+- Implemented disaster recovery procedures achieving RTO of 1 hour
+- Trained team on Kubernetes best practices and container orchestration
+
+DevOps Engineer, SystemsAdmin Corp (2015-2017)
+- Managed on-premises infrastructure for 200+ servers
+- Implemented configuration management using Ansible and Chef
+- Built log aggregation system processing 10TB daily using Elasticsearch
+- Developed custom monitoring solutions using Grafana and Prometheus
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS, Google Cloud Platform, Azure
+Container & Orchestration: Docker, Kubernetes, Docker Swarm, Helm
+Infrastructure-as-Code: Terraform, CloudFormation, Ansible, Puppet
+CI/CD: Jenkins, GitLab CI, GitHub Actions, CircleCI
+Monitoring: Prometheus, Grafana, ELK Stack, Datadog
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Languages: Python, Bash, Go
+
+EDUCATION
+Bachelor of Science in Systems Administration, Oregon State University (2015)
+
+CERTIFICATIONS
+Kubernetes Administrator (CKA) Certified
+AWS Certified Solutions Architect - Professional
+Terraform Associate Certification

@@ -1,0 +1,31 @@
+Nathan Scott
+nathan.scott@email.com | (555) 789-0123
+
+PROFESSIONAL SUMMARY
+API Developer with 4+ years of experience building scalable REST and GraphQL APIs. Strong expertise in API design, authentication, and API gateway management.
+
+EXPERIENCE
+Senior API Developer, APIPlatform (2021-Present)
+- Designed and developed REST APIs serving 50M+ requests monthly
+- Implemented OAuth2 authentication and API rate limiting
+- Migrated legacy SOAP services to GraphQL reducing payload by 60%
+
+API Developer, TechServices (2019-2021)
+- Built microservices APIs using Spring Boot and Node.js
+- Implemented API versioning and backward compatibility
+- Created comprehensive API documentation with OpenAPI
+
+Junior Developer, StartupHub (2018-2019)
+- Developed HTTP endpoints and API implementations
+- Participated in API design reviews
+- Wrote unit tests for API functionality
+
+TECHNICAL SKILLS
+Languages: Java, Node.js, Python, Go
+Frameworks: Spring Boot, Express.js, FastAPI, Gin
+API: REST, GraphQL, WebSockets, gRPC
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Postman, Swagger/OpenAPI, Git
+
+EDUCATION
+Bachelor of Science in Computer Science, University of Texas (2018)

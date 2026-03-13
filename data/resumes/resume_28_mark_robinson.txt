@@ -1,0 +1,33 @@
+Mark Robinson
+mark.robinson@email.com | (555) 901-2345
+
+PROFESSIONAL SUMMARY
+Robotics Engineer with 6+ years of experience designing and developing robotic systems. Expert in robot design, control systems, and computer vision.
+
+EXPERIENCE
+Senior Robotics Engineer, RoboticsSolutions (2020-Present)
+- Designed autonomous robots deployed to 50+ manufacturing plants
+- Implemented computer vision and object detection systems
+- Developed robot control software using ROS
+
+Robotics Engineer, AutomationTech (2017-2020)
+- Designed mechanical and electrical systems for robots
+- Implemented motion planning algorithms
+- Developed robot simulation and testing frameworks
+
+Junior Engineer, RoboticStartup (2015-2017)
+- Assisted with robot design and development
+- Implemented control algorithms
+- Performed robot testing and calibration
+
+TECHNICAL SKILLS
+Languages: Python, C++, ROS, MATLAB
+Robotics: ROS, ROS 2, CARLA, Gazebo
+Computer Vision: OpenCV, TensorFlow, PyTorch
+Control Systems: PID Control, State Machines, Optimization
+CAD: SolidWorks, Fusion 360, STEP/IGES
+Tools: Git, Jenkins, Docker
+
+EDUCATION
+Master of Science in Robotics, Carnegie Mellon University (2015)
+Bachelor of Science in Mechanical Engineering, MIT (2013)

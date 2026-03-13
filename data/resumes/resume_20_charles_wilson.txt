@@ -1,0 +1,33 @@
+Charles Wilson
+charles.wilson@email.com | (555) 123-6789
+
+PROFESSIONAL SUMMARY
+Performance Engineer with 7+ years of experience optimizing application and infrastructure performance. Expert in load testing, bottleneck analysis, and performance tuning.
+
+EXPERIENCE
+Senior Performance Engineer, PerformancePro (2020-Present)
+- Optimized applications reducing response time by 70%
+- Performed load testing for applications handling 1M+ concurrent users
+- Implemented caching strategies improving throughput by 5x
+- Designed scalability architecture for high-traffic systems
+
+Performance Engineer, TechOptimization (2017-2020)
+- Conducted performance testing and profiling
+- Identified and resolved performance bottlenecks
+- Implemented database and application optimizations
+
+Junior Performance Analyst, StartupTech (2015-2017)
+- Assisted with performance testing activities
+- Created performance reports and recommendations
+- Supported production monitoring and analysis
+
+TECHNICAL SKILLS
+Tools: JMeter, Locust, LoadRunner, New Relic, DataDog
+Languages: Python, Java, Go, SQL
+Databases: PostgreSQL, MySQL, MongoDB optimization
+Monitoring: Prometheus, Grafana, ELK Stack, Splunk
+Cloud: AWS optimization, Azure performance tuning
+Specialization: Load Testing, Profiling, Scalability
+
+EDUCATION
+Bachelor of Science in Computer Science, Carnegie Mellon University (2015)

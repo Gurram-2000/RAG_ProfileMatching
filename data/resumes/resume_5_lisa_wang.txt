@@ -1,0 +1,39 @@
+Lisa Wang
+lisa.wang@email.com | (555) 678-9012
+
+PROFESSIONAL SUMMARY
+Mobile App Developer with 6+ years of experience building iOS and Android applications used by millions. Expertise in native development, cross-platform frameworks, and performance optimization.
+
+EXPERIENCE
+Senior Mobile Developer, MobileApps Inc (2019-Present)
+- Led development of flagship iOS and Android apps with 5M+ downloads
+- Implemented complex features using Swift and Kotlin with performance-first approach
+- Reduced app crash rate by 80% through profiling and optimization
+- Mentored team of 6 mobile developers on best practices
+
+Mobile Developer, AppStudio (2017-2019)
+- Developed feature-rich iOS apps using Swift and UIKit framework
+- Built Android applications with Jetpack architecture components
+- Implemented offline-first syncing using Core Data and Room Database
+- Collaborated with design team on UI/UX implementation
+
+Junior Mobile Developer, MobileStart (2016-2017)
+- Built iOS apps using Objective-C and Swift
+- Developed Android features using Java and early Jetpack components
+- Participated in code reviews and learned mobile development best practices
+
+TECHNICAL SKILLS
+iOS: Swift, Objective-C, UIKit, SwiftUI, Combine, Core Data
+Android: Kotlin, Java, Jetpack, Room, WorkManager, LiveData
+Cross-platform: React Native, Flutter
+Backend APIs: REST, GraphQL, WebSockets
+Databases: SQLite, Firebase Realtime DB, Firestore
+Tools: Xcode, Android Studio, Git, JIRA, TestFlight
+Testing: XCTest, Espresso, Unit Testing, UI Testing
+
+EDUCATION
+Bachelor of Science in Computer Science, University of California, Berkeley (2016)
+
+CERTIFICATIONS
+Apple Certified Associate - iOS App Development
+Google Associate Android Developer Certification

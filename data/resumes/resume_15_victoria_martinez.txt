@@ -1,0 +1,31 @@
+Victoria Martinez
+victoria.martinez@email.com | (555) 678-9012
+
+PROFESSIONAL SUMMARY
+Analytics Engineer with 5+ years of experience transforming raw data into actionable business insights. Expertise in BI tools, data modeling, and reporting infrastructure.
+
+EXPERIENCE
+Senior Analytics Engineer, InsightTech (2020-Present)
+- Built data warehouse and ETL pipelines for 100+ reports
+- Implemented semantic layer for analytics democratization
+- Led analytics initiative improving decision-making ROI by 40%
+
+Analytics Engineer, DataDriven (2018-2020)
+- Developed Tableau dashboards used by 500+ stakeholders
+- Optimized SQL queries and data models
+- Trained business users on analytics tools
+
+Data Analyst, StartupAnalytics (2016-2018)
+- Created Excel dashboards and reports
+- Analyzed user behavior and product metrics
+- Supported business intelligence initiatives
+
+TECHNICAL SKILLS
+BI Tools: Tableau, Power BI, Looker, Microstrategy
+Languages: SQL, Python, DAX
+Databases: Snowflake, BigQuery, Redshift, PostgreSQL
+Cloud: AWS, Google Cloud, Azure
+Visualization: Data Storytelling, Dashboard Design
+
+EDUCATION
+Bachelor of Science in Statistics, University of Wisconsin (2016)

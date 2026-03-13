@@ -1,0 +1,32 @@
+Sandra Evans
+sandra.evans@email.com | (555) 890-1234
+
+PROFESSIONAL SUMMARY
+Information Architect with 5+ years of experience designing information systems and knowledge management solutions. Expert in content strategy, taxonomy design, and user research.
+
+EXPERIENCE
+Senior Information Architect, ContentStrategy (2020-Present)
+- Designed information architecture for 100+ page websites
+- Implemented knowledge management systems for 1000+ users
+- Conducted user research informing site redesigns
+
+Information Architect, DigitalSolutions (2017-2020)
+- Created wireframes and site maps for complex applications
+- Implemented metadata and taxonomy systems
+- Conducted card sorting and user testing studies
+
+Content Strategist, WebAgency (2015-2017)
+- Assisted with content planning and organization
+- Created content strategies for websites
+- Performed content audits and analysis
+
+TECHNICAL SKILLS
+Tools: Figma, Adobe XD, Miro, Lucidchart, Axure
+Methods: User Research, Card Sorting, Tree Testing
+Disciplines: Information Architecture, Content Strategy, UX
+Technologies: HTML, CSS, JavaScript fundamentals
+Analytics: Google Analytics, Hotjar, Mixpanel
+
+EDUCATION
+Master of Science in Information Design, Pratt Institute (2015)
+Bachelor of Arts in English, University of Michigan (2013)

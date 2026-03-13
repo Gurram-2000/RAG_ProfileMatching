@@ -1,0 +1,38 @@
+Alex Martinez
+alex.martinez@email.com | (555) 789-0123
+
+PROFESSIONAL SUMMARY
+Backend Engineer with 5+ years of experience building scalable microservices and distributed systems. Strong expertise in Java, Go, and Python with focus on performance and reliability.
+
+EXPERIENCE
+Senior Backend Engineer, MicroservicesCorp (2020-Present)
+- Designed and implemented microservices architecture supporting 50M+ requests daily
+- Optimized database queries reducing API latency by 70%
+- Implemented distributed tracing using Jaeger improving debugging efficiency
+- Led team of 5 engineers on system reliability and performance
+
+Backend Engineer, StartupTech (2018-2020)
+- Developed RESTful APIs using Java Spring Boot and Go microservices
+- Implemented message queues using RabbitMQ and Kafka for async processing
+- Designed caching strategies using Redis improving throughput by 5x
+- Participated in on-call rotation maintaining 99.5% uptime
+
+Junior Backend Developer, CodeShop (2017-2018)
+- Built backend services using Java and Python
+- Created database schemas and optimized queries
+- Wrote unit tests achieving 80%+ code coverage
+
+TECHNICAL SKILLS
+Languages: Java, Go, Python, C++, SQL
+Frameworks: Spring Boot, Gin, FastAPI, Django
+Databases: PostgreSQL, MySQL, MongoDB, Elasticsearch
+Cache: Redis, Memcached
+Message Queues: Kafka, RabbitMQ
+Cloud: AWS, Google Cloud
+Tools: Docker, Kubernetes, Git, Maven, Gradle
+
+EDUCATION
+Bachelor of Science in Computer Science, Arizona State University (2017)
+
+CERTIFICATIONS
+AWS Certified Developer - Associate

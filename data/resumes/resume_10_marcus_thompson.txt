@@ -1,0 +1,38 @@
+Marcus Thompson
+marcus.thompson@email.com | (555) 123-0987
+
+PROFESSIONAL SUMMARY
+Product Manager with 6+ years of experience building successful products from ideation to launch. Strong background in user research, roadmap planning, and cross-functional leadership.
+
+EXPERIENCE
+Senior Product Manager, ProductInnovation (2020-Present)
+- Led product strategy and roadmap for flagship product serving 2M+ users
+- Increased user engagement by 150% through feature prioritization and UX improvements
+- Managed product team of 8 and coordinated with engineering and design
+- Conducted user research and implemented feedback loops
+
+Product Manager, StartupVenture (2017-2020)
+- Defined product strategy and launched 5 major features
+- Increased conversion rate by 45% through A/B testing and optimization
+- Gathered user requirements and created detailed product specifications
+- Managed product metrics and KPIs
+
+Product Associate, TechStartup (2015-2017)
+- Supported product development and user testing
+- Analyzed user data and created feature requirements
+- Coordinated with cross-functional teams on feature launches
+
+TECHNICAL SKILLS
+Product Tools: JIRA, Confluence, Figma, Amplitude, Mixpanel
+Analytics: SQL, Tableau, Power BI, Google Analytics
+Methods: User Research, Prototyping, A/B Testing, Agile
+Technical Knowledge: APIs, Databases, Cloud Architecture
+Communication: Stakeholder Management, Data Storytelling
+
+EDUCATION
+Master of Business Administration, Northwestern Kellogg (2016)
+Bachelor of Science in Business Administration, University of Michigan (2015)
+
+CERTIFICATIONS
+Pragmatic Marketing Certified
+Product School Certification

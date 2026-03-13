@@ -1,0 +1,4 @@
+{
+  "title": "Data Engineer",
+  "description": "We're building a data platform that processes petabytes of data daily. We need a skilled Data Engineer to help us build and maintain our data infrastructure.\n\nResponsibilities:\n- Design and implement data pipelines using Spark and Airflow\n- Build data warehouses and data lakes\n- Optimize ETL processes for performance\n- Collaborate with data scientists and analysts\n- Ensure data quality and consistency\n\nRequirements:\n- 4+ years of data engineering experience\n- Strong SQL and Python skills\n- Experience with Apache Spark and big data tools\n- Must have: Python, SQL, Apache Spark\n- Nice to have: Kafka, Scala, DBT, Snowflake\n\nEducation:\n- Bachelor's degree in Computer Science or related field\n\nLocation: San Francisco, CA\nSalary: $170,000 - $240,000"
+}

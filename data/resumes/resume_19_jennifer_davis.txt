@@ -1,0 +1,36 @@
+Jennifer Davis
+jennifer.davis@email.com | (555) 012-3456
+
+PROFESSIONAL SUMMARY
+Business Analyst with 6+ years of experience analyzing business requirements and designing technical solutions. Strong background in requirements gathering, process improvement, and stakeholder management.
+
+EXPERIENCE
+Senior Business Analyst, ConsultingPlus (2020-Present)
+- Gathered requirements for $10M+ transformation initiatives
+- Designed business process improvements reducing manual work by 50%
+- Created detailed user stories and acceptance criteria for 50+ features
+
+Business Analyst, BusinessSolutions (2017-2020)
+- Conducted interviews with 100+ stakeholders
+- Created detailed business requirements documents
+- Supported testing and user acceptance activities
+
+Junior Business Analyst, TechConsult (2015-2017)
+- Assisted in requirements gathering and analysis
+- Created process documentation and workflows
+- Supported project implementation teams
+
+TECHNICAL SKILLS
+Analysis: UML, Data Flow Diagrams, Entity Relationship Diagrams
+Tools: JIRA, Confluence, Visio, Lucidchart, Microsoft Office
+Methodologies: Agile, Waterfall, Six Sigma, Lean
+Technical Knowledge: SQL, APIs, Cloud Architecture, Databases
+Communication: Stakeholder Management, Presentations, Technical Writing
+
+EDUCATION
+Master of Business Administration, University of Michigan (2016)
+Bachelor of Science in Business Administration, Indiana University (2015)
+
+CERTIFICATIONS
+Certified Business Analyst (CBP)
+Six Sigma Green Belt

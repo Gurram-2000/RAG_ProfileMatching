@@ -1,0 +1,38 @@
+Jessica Lee
+jessica.lee@email.com | (555) 890-1234
+
+PROFESSIONAL SUMMARY
+QA Engineer with 6+ years of experience in test automation, performance testing, and quality assurance. Expert in designing comprehensive test strategies and implementing automation frameworks.
+
+EXPERIENCE
+Senior QA Engineer, TestingFirst (2019-Present)
+- Designed test automation framework used by 50+ QA engineers
+- Implemented continuous testing in CI/CD pipeline reducing bug escape rate by 85%
+- Led performance testing initiatives identifying bottlenecks saving 30% infrastructure costs
+- Mentored junior QA engineers on automation best practices
+
+QA Engineer, SoftwareQuality (2017-2019)
+- Built test automation framework using Selenium and Python
+- Implemented API testing using RestAssured and Postman
+- Created performance testing scripts using Apache JMeter
+- Executed manual and automated test cases for web applications
+
+Junior QA Engineer, BugsBegone (2016-2017)
+- Performed manual testing of web and mobile applications
+- Created test cases and test data
+- Reported and tracked bugs using JIRA
+
+TECHNICAL SKILLS
+Test Automation: Selenium, Cypress, TestNG, JUnit, Pytest
+Performance: Apache JMeter, LoadRunner, Gatling
+API Testing: Postman, RestAssured, SoapUI
+Languages: Python, Java, JavaScript
+CI/CD: Jenkins, GitLab CI, GitHub Actions
+Databases: SQL, MongoDB
+Tools: JIRA, TestRail, Git
+
+EDUCATION
+Bachelor of Science in Computer Science, University of Illinois (2016)
+
+CERTIFICATIONS
+ISTQB Certified Tester - Foundation Level

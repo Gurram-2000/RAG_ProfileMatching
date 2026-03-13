@@ -1,0 +1,39 @@
+Emily Rodriguez
+emily.rodriguez@email.com | (555) 456-7890
+
+PROFESSIONAL SUMMARY
+Data Engineer with 5+ years experience building robust data infrastructure and pipelines. Specialized in big data technologies, ETL processes, and data warehousing. Excellent problem-solving and communication skills.
+
+EXPERIENCE
+Senior Data Engineer, DataFlowSystems (2020-Present)
+- Designed and implemented lakehouse architecture using Delta Lake processing 500GB daily
+- Built real-time streaming pipelines using Kafka and Spark Structured Streaming
+- Optimized Spark jobs reducing query execution time by 65%
+- Led team of 4 data engineers implementing best practices
+
+Data Engineer, DataWarehouseCo (2018-2020)
+- Developed ETL pipelines using Python and Apache Airflow managing 50+ daily jobs
+- Implemented dimensional modeling for OLAP cube design
+- Improved data quality through validation frameworks and data profiling
+- Collaborated with analytics team to optimize reporting queries
+
+Junior Data Engineer, InsightAnalytics (2017-2018)
+- Built data pipelines using SQL and Python scripts
+- Created data transformation logic for customer analytics
+- Documented data architecture and ETL processes
+
+TECHNICAL SKILLS
+Big Data: Apache Spark, Hadoop, Hive, Kafka
+Languages: Python, Scala, SQL, Java
+Data Tools: Apache Airflow, DBT, Talend, Informatica
+Cloud: AWS (EMR, S3, Glue), Azure Data Factory, GCP
+Databases: PostgreSQL, Snowflake, Redshift, BigQuery, Cassandra
+Messaging: Kafka, RabbitMQ, Pub/Sub
+Visualization: Tableau, Power BI, Looker
+
+EDUCATION
+Bachelor of Science in Information Systems, San Jose State University (2017)
+
+CERTIFICATIONS
+Databricks Certified Data Engineer
+AWS Certified Data Analytics - Specialty

@@ -1,0 +1,37 @@
+Sarah Chen
+sarah.chen@email.com | (555) 234-5678
+
+PROFESSIONAL SUMMARY
+Full-stack web developer with 7+ years building scalable web applications using React, Node.js, and cloud platforms. Specialized in creating high-performance, user-centric applications with modern development practices.
+
+EXPERIENCE
+Senior Full-Stack Developer, TechWebInc (2019-Present)
+- Led development of microservices architecture handling 10M daily active users
+- Built React-based admin dashboard with 200+ interactive components
+- Implemented REST APIs and GraphQL endpoints achieving 99.9% uptime
+- Mentored 8 junior developers and established coding standards
+
+Full-Stack Engineer, WebStudio (2017-2019)
+- Developed e-commerce platform using Node.js and React generating $5M annual revenue
+- Implemented CI/CD pipeline using Jenkins reducing deployment time by 75%
+- Optimized database queries improving application performance by 50%
+
+Frontend Developer, StartupHub (2016-2017)
+- Built responsive UI using React, Angular framework fundamentals
+- Implemented unit and integration tests achieving 85% code coverage
+- Collaborated with UX/design teams on user experience improvements
+
+TECHNICAL SKILLS
+Frontend: React, Vue.js, HTML5, CSS3, TypeScript, Redux
+Backend: Node.js, Express.js, Django, Flask, Python
+Databases: PostgreSQL, MySQL, MongoDB
+Cloud: AWS, Azure, GCP, Docker, Kubernetes
+DevOps: Jenkins, GitLab CI, GitHub Actions, Terraform
+Tools: Git, Webpack, Jest, REST API, GraphQL
+
+EDUCATION
+Bachelor of Science in Computer Science, University of Washington (2016)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Associate
+Docker Certified Associate

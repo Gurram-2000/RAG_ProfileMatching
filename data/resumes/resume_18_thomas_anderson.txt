@@ -1,0 +1,36 @@
+Thomas Anderson
+thomas.anderson@email.com | (555) 901-2345
+
+PROFESSIONAL SUMMARY
+Systems Administrator with 6+ years of experience managing Windows and Linux infrastructure. Expertise in system administration, patch management, and infrastructure automation.
+
+EXPERIENCE
+Senior Systems Administrator, SystemsManagement (2020-Present)
+- Managed infrastructure for 1000+ servers across multiple data centers
+- Implemented Infrastructure-as-Code using PowerShell and Terraform
+- Reduced system downtime by 80% through proactive monitoring
+
+Systems Administrator, ITServices (2017-2020)
+- Administered Windows Server and Linux (CentOS/Ubuntu) environments
+- Implemented group policy and system hardening
+- Managed backup and disaster recovery procedures
+
+Junior Systems Admin, TechCorp (2015-2017)
+- Supported 500+ desktop and server infrastructure
+- Managed user accounts and access permissions
+- Performed routine system maintenance and updates
+
+TECHNICAL SKILLS
+Operating Systems: Windows Server, Red Hat, CentOS, Ubuntu
+Cloud: AWS EC2, Azure VMs, VMware vSphere
+Automation: PowerShell, Bash, Terraform, Ansible
+Monitoring: Nagios, Zabbix, Splunk, ELK Stack
+Virtualization: VMware ESXi, Hyper-V, KVM
+Backup: Commvault, Veeam, NetBackup
+
+EDUCATION
+Bachelor of Science in Information Systems, Penn State (2015)
+
+CERTIFICATIONS
+Microsoft Certified Systems Administrator (MCSA)
+CompTIA Linux+

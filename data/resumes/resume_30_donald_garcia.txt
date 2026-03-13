@@ -1,0 +1,36 @@
+Donald Garcia
+donald.garcia@email.com | (555) 123-7890
+
+PROFESSIONAL SUMMARY
+Scrum Master with 5+ years of experience facilitating Agile transformations and leading high-performing teams. Expert in Agile methodologies, coaching, and organizational change.
+
+EXPERIENCE
+Senior Scrum Master, AgileCorp (2020-Present)
+- Coached 5 Agile teams improving velocity by 40%
+- Facilitated organizational transformation to Agile across 50+ teams
+- Implemented scaled Agile framework (SAFe) for portfolio management
+
+Scrum Master, AgileSolutions (2017-2020)
+- Supported product development teams with daily standups and ceremonies
+- Facilitated retrospectives and continuous improvement initiatives
+- Removed impediments and coached team members
+
+Junior Scrum Master, StartupAgile (2015-2017)
+- Assisted with sprint planning and execution
+- Maintained sprint boards and team metrics
+- Supported Agile team processes
+
+TECHNICAL SKILLS
+Methodologies: Scrum, Kanban, XP, SAFe
+Tools: JIRA, Azure DevOps, Monday.com, Miro
+Facilitation: Retrospectives, Planning, Ceremonies
+Coaching: Team Development, Individual Coaching
+Metrics: Velocity, Burndown, Cumulative Flow
+
+EDUCATION
+Master of Business Administration, INSEAD (2015)
+Bachelor of Science in Business Administration, University of Pennsylvania (2013)
+
+CERTIFICATIONS
+Certified Scrum Master (CSM)
+SAFe Agilist (SA)
